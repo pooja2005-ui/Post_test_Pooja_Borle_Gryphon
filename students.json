@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Aarav",
+        "age": 21,
+        "city": "Mumbai",
+        "course": "Science",
+        "marks": 56
+    },
+    {
+        "name": "Varun",
+        "age": 19,
+        "city": "Bhopal",
+        "course": "Maths",
+        "marks": 78
+    },
+    {
+        "name": "Priya",
+        "age": 20,
+        "city": "Pune",
+        "course": "Biology",
+        "marks": 69
+    },
+    {
+        "name": "Rahul",
+        "age": 22,
+        "city": "Nagpur",
+        "course": "physics",
+        "marks": 89
+    }
+]
